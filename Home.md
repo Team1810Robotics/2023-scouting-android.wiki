@@ -1,1 +1,2 @@
-Welcome to the 2023-scouting-android wik
+Welcome to the 2023-scouting-android wiki
+
